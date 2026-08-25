@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Shortcut command: youtube <url> [output-dir]
+# Runs yt2mp3.sh from anywhere
+
+REAL_PATH="$(readlink /usr/local/bin/youtube || echo "$0")"
+SCRIPT_DIR="$(cd "$(dirname "$REAL_PATH")" && pwd)"
+exec "$SCRIPT_DIR/yt2mp3.sh" "$@"
