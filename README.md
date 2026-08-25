@@ -1,6 +1,6 @@
 # yt2mp3
 
-A tiny macOS shell script that downloads a YouTube video as a high-quality MP3, with embedded thumbnail and metadata. Playlist links always download just the single video — never the full playlist.
+A tiny macOS shell script that downloads a YouTube video as a high-quality MP3, with embedded thumbnail and metadata.
 
 ## Requirements
 
