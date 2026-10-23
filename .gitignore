@@ -1,2 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+release/
 downloads/
 .DS_Store
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+.claude/settings.local.json

@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; width: 512px; height: 512px; background: #ffffff; overflow: hidden; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif; position: relative; }
+  .tile { position: absolute; top: 180px; width: 92px; height: 92px; border-radius: 14px; }
+  .tile.yt { left: 136px; background: #ff5a5f; }
+  .tile.mp3 { left: 284px; background: #78a6f5; }
+  .inner { position: absolute; left: 14px; top: 14px; width: 64px; height: 64px; border-radius: 8px; background: #2b3a55; display: flex; align-items: center; justify-content: center; }
+  .play { width: 0; height: 0; border-left: 26px solid #ffffff; border-top: 16px solid transparent; border-bottom: 16px solid transparent; margin-left: 6px; }
+  .note { color: #ffffff; font-size: 40px; line-height: 1; font-weight: 600; transform: translateY(-2px); }
+  .dots { position: absolute; top: 220px; left: 230px; display: flex; gap: 8px; }
+  .dots span { width: 12px; height: 12px; border-radius: 50%; }
+  .dots span:nth-child(1) { background: #ffb3b5; }
+  .dots span:nth-child(2) { background: #ff6a6f; }
+  .dots span:nth-child(3) { background: #78a6f5; }
+  .title { position: absolute; top: 294px; width: 100%; text-align: center; font-size: 36px; font-weight: 500; letter-spacing: -0.01em; }
+  .title .a { color: #ff5a5f; }
+  .title .b { color: #78a6f5; }
+  .sub { position: absolute; top: 340px; width: 100%; text-align: center; font-size: 11px; color: #7a8599; }
+  .bars { position: absolute; top: 360px; left: 0; width: 100%; display: flex; justify-content: center; gap: 6px; }
+  .bars span { height: 3px; border-radius: 2px; }
+  .bars span:nth-child(1) { width: 18px; background: #ff5a5f; }
+  .bars span:nth-child(2) { width: 34px; background: #78a6f5; }
+</style>
+</head>
+<body>
+  <div class="tile yt"><div class="inner"><div class="play"></div></div></div>
+  <div class="dots"><span></span><span></span><span></span></div>
+  <div class="tile mp3"><div class="inner"><div class="note">&#9835;</div></div></div>
+  <div class="title"><span class="a">YouTube</span> <span class="b">to MP3</span></div>
+  <div class="sub">link to music, instantly</div>
+  <div class="bars"><span></span><span></span></div>
+</body>
+</html>
